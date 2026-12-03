@@ -1,6 +1,23 @@
 Method 
 ===============
 
+name of the method
+access specifier
+return type/output type/ no input means void
+no/1 or more than 1 input parameters
+
+ public int add(int a, int b){
+
+   int c = a+b;
+  return c;
+}
+
+java A
+
+A.main()
+
+public static void main(String args[])
+
 step1 = java Main 1234 Thomas abc123 2000
 
 args[] 
@@ -33,6 +50,16 @@ Constructor
  It is a method having same name as the class , whose return type is the object of the class , but it not explicitly mentioned
 
 - 2 type of constructor - 1. default or empty constructor with no input 2. Parametrized constructor
+
+=====================
+
+variable - 1 . Non-static /object/ instance variable
+
+           2. static / class variable
+
+
+
+
 
 
 
