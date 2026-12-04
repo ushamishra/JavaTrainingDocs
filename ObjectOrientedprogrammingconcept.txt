@@ -7,6 +7,13 @@ Object Oriented programming concept (OOPS)
 3. Polymorphism  - overloading  - method or constructor same name, but different inputs /method signature
                    overriding - static or instance method can be overrided by the sub class or child class when there is same method signature
 
-4. Encapsulation - packaging or bundling of data and method into single unit is called encapsulation, method is to operate on data or safeguard data 
+4.Encapsulation - packaging or bundling of data and method into single unit is called encapsulation, method is to operate on data using the method to safeguard data 
 
+5. Abstraction : hides the underline complex implementation and only exposing the essential functionality to user.
+
+In java we can achieve abstacrion using
+
+ 1.Interface 
+
+ 2.Abstract class 
 
